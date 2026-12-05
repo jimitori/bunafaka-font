@@ -5,19 +5,20 @@ Afaka Atumisi created the script in 1908–1910.
 
 Type Ndyuka in Latin letters. The font shows Afaka.
 
-**Download:** [latest release](https://github.com/jimitori/bunafaka-font/releases/latest) — OTF, TTF, WOFF2.
+**Download:** [latest release](https://github.com/jimitori/bunafaka-font/releases/latest), OTF, TTF and WOFF2.
 The same files are in [`fonts/`](fonts/).
 
-## What makes this font different
+## Why this font
 
-1. **The signs are handwritten.** They do not try to look like a typeface: no even strokes, no shared
-   geometry, no common proportions. People wrote Afaka by hand, in letters and notebooks.
-   The font keeps that hand.
-2. **Sign variants will come.** Manuscripts write one sign in very different ways.
-   Today each sign has one shape. The next version will add variants.
-3. **It works with plain text.** Other Afaka fonts do not use OpenType, so you must first convert
-   the text into their own codes. Bun Afaka does the conversion itself. Take any Ndyuka text
-   that is already digitised in Latin and change the font.
+The Afaka fonts I found have no OpenType rules. To set a Ndyuka text in them, you first rewrite it in
+the font's own codes. Bun Afaka does this itself. You can set a Ndyuka text that is already
+digitised in Latin without changes.
+
+The signs are drawn by hand. I did not try to make them look like type: Afaka was written with a
+pen, in letters and notebooks.
+
+In the manuscripts, one sign has several shapes, which differ from writer to writer. Today the
+font has one shape per sign. The next version will add the other shapes.
 
 ## How typing works
 
@@ -46,7 +47,7 @@ shows the consonant. It changes to the Afaka sign when the syllable is complete.
 | full stop (a long vertical stroke) | `.` `/` `\` `\|` |
 | exclamation (a column of small rings) | `!` |
 | Halley's comet | `*` |
-| question mark — not in the manuscripts, a modern addition | `?` |
+| question mark (not in the manuscripts, a modern addition) | `?` |
 
 ## Licence
 
