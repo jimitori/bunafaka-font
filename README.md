@@ -14,10 +14,9 @@ The Afaka fonts I found have no OpenType rules. To set a Ndyuka text in them, yo
 the font's own codes. Bun Afaka does this itself. You can set a Ndyuka text that is already
 digitised in Latin without changes.
 
-The signs are drawn by hand. I did not try to make them look like type: Afaka was written with a
-pen, in letters and notebooks.
+The signs are drawn by hand on a tablet and kept handwritten. They are not meant to look like type.
 
-In the manuscripts, one sign has several shapes, which differ from writer to writer. Today the
+In the manuscripts, one sign has several shapes. Today the
 font has one shape per sign. The next version will add the other shapes.
 
 ## How typing works
